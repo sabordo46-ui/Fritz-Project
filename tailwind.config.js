@@ -1,0 +1,53 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+	content: [
+		'./app/**/*.{js,jsx,ts,tsx}',
+		'./components/**/*.{js,jsx,ts,tsx}',
+		'./src/**/*.{js,jsx,ts,tsx}',
+		'./sockets/**/*.{js,jsx,ts,tsx}',
+	],
+	presets: [require('nativewind/preset')],
+	theme: {
+		extend: {
+			fontFamily: {
+				sans: ['Nunito-Regular', 'sans-serif'],
+				primary: ['Nunito-Regular', 'sans-serif'],
+				'primary-light': ['Nunito-Light', 'sans-serif'],
+				'primary-medium': ['Nunito-Medium', 'sans-serif'],
+				'primary-semibold': ['Nunito-SemiBold', 'sans-serif'],
+				'primary-bold': ['Nunito-Bold', 'sans-serif'],
+				'primary-extrabold': ['Nunito-ExtraBold', 'sans-serif'],
+				'primary-black': ['Nunito-Black', 'sans-serif'],
+				secondary: ['MPLUSRounded1c-Regular', 'sans-serif'],
+				'secondary-light': ['MPLUSRounded1c-Light', 'sans-serif'],
+				'secondary-medium': ['MPLUSRounded1c-Medium', 'sans-serif'],
+				'secondary-semibold': ['MPLUSRounded1c-Bold', 'sans-serif'],
+				'secondary-bold': ['MPLUSRounded1c-Bold', 'sans-serif'],
+			},
+			colors: {
+				accent: '#F3BB24',
+				primary: '#D52A28',
+				secondary: '#F68B46',
+				tertiary: '#FFD967',
+				background: '#FFFBEB',
+				textMain: '#343132',
+				cardBorder: '#B7B7B7',
+				textSecondary: '#6B7280',
+				mart: {
+					50: '#E6F4F0',
+					100: '#C2E3D9',
+					200: '#97CDBB',
+					300: '#6CB89D',
+					400: '#3E9C7B',
+					500: '#217D61',
+					600: '#16624C',
+					700: '#11503E',
+					800: '#0C3C2D',
+					900: '#0B493A',
+				},
+				disabled: '#A55251',
+			},
+		},
+	},
+	plugins: [],
+};
